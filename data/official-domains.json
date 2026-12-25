@@ -1,0 +1,422 @@
+[
+  {
+    "name": "OBS Studio",
+    "category": "Screen Recording & Streaming",
+    "officialDomain": "obsproject.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "7-Zip",
+    "category": "File Archiver",
+    "officialDomain": "7-zip.org",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "VLC media player",
+    "category": "Media Player",
+    "officialDomain": "videolan.org",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Rufus",
+    "category": "Bootable USB Utility",
+    "officialDomain": "rufus.ie",
+    "platforms": "Windows"
+  },
+  {
+    "name": "PuTTY",
+    "category": "SSH & Telnet Client",
+    "officialDomain": "chiark.greenend.org.uk",
+    "platforms": "Windows"
+  },
+  {
+    "name": "Notepad++",
+    "category": "Text & Code Editor",
+    "officialDomain": "notepad-plus-plus.org",
+    "platforms": "Windows"
+  },
+  {
+    "name": "qBittorrent",
+    "category": "BitTorrent Client",
+    "officialDomain": "qbittorrent.org",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "FileZilla Client",
+    "category": "FTP & SFTP Client",
+    "officialDomain": "filezilla-project.org",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "MSI Afterburner",
+    "category": "GPU Monitoring & Tuning",
+    "officialDomain": "msi.com",
+    "platforms": "Windows"
+  },
+  {
+    "name": "KeePassXC",
+    "category": "Offline Password Manager",
+    "officialDomain": "keepassxc.org",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "VeraCrypt",
+    "category": "Disk Encryption",
+    "officialDomain": "veracrypt.fr",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "AnyDesk",
+    "category": "Remote Desktop",
+    "officialDomain": "anydesk.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Audacity",
+    "category": "Audio Editor",
+    "officialDomain": "audacityteam.org",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "GIMP",
+    "category": "Image Editor",
+    "officialDomain": "gimp.org",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "HandBrake",
+    "category": "Video Transcoder",
+    "officialDomain": "handbrake.fr",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "WinSCP",
+    "category": "SFTP & SCP Client",
+    "officialDomain": "winscp.net",
+    "platforms": "Windows"
+  },
+  {
+    "name": "FFmpeg",
+    "category": "Audio & Video CLI Framework",
+    "officialDomain": "ffmpeg.org",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "yt-dlp",
+    "category": "Media CLI Utility",
+    "officialDomain": "github.com/yt-dlp/yt-dlp",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Homebrew",
+    "category": "macOS Package Manager",
+    "officialDomain": "brew.sh",
+    "platforms": "macOS"
+  },
+  {
+    "name": "Tor Browser",
+    "category": "Privacy & Anonymity Browser",
+    "officialDomain": "torproject.org",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Visual Studio Code",
+    "category": "Code Editor",
+    "officialDomain": "code.visualstudio.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Blender",
+    "category": "3D Creation Suite",
+    "officialDomain": "blender.org",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "LibreOffice",
+    "category": "Office Suite",
+    "officialDomain": "libreoffice.org",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Mozilla Firefox",
+    "category": "Web Browser",
+    "officialDomain": "mozilla.org",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Brave Browser",
+    "category": "Web Browser",
+    "officialDomain": "brave.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "MySQL Community Server",
+    "category": "Database",
+    "officialDomain": "dev.mysql.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "PostgreSQL",
+    "category": "Database",
+    "officialDomain": "postgresql.org",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Python",
+    "category": "Programming Runtime",
+    "officialDomain": "python.org",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Node.js",
+    "category": "JavaScript Runtime",
+    "officialDomain": "nodejs.org",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Git",
+    "category": "Version Control",
+    "officialDomain": "git-scm.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Docker Desktop",
+    "category": "Containers",
+    "officialDomain": "docker.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "WinRAR",
+    "category": "File Archiver",
+    "officialDomain": "win-rar.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Wireshark",
+    "category": "Network Analyzer",
+    "officialDomain": "wireshark.org",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Obsidian",
+    "category": "Markdown Notes",
+    "officialDomain": "obsidian.md",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Telegram Desktop",
+    "category": "Messaging",
+    "officialDomain": "desktop.telegram.org",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Everything",
+    "category": "Instant File Search",
+    "officialDomain": "voidtools.com",
+    "platforms": "Windows"
+  },
+  {
+    "name": "Microsoft PowerToys",
+    "category": "Windows Utilities",
+    "officialDomain": "github.com/microsoft/PowerToys",
+    "platforms": "Windows"
+  },
+  {
+    "name": "HWiNFO",
+    "category": "Hardware Diagnostics",
+    "officialDomain": "hwinfo.com",
+    "platforms": "Windows"
+  },
+  {
+    "name": "CPU-Z",
+    "category": "Hardware Info",
+    "officialDomain": "cpuid.com",
+    "platforms": "Windows"
+  },
+  {
+    "name": "CrystalDiskInfo",
+    "category": "SSD Health Monitor",
+    "officialDomain": "crystalmark.info",
+    "platforms": "Windows"
+  },
+  {
+    "name": "ShareX",
+    "category": "Screen Capture",
+    "officialDomain": "getsharex.com",
+    "platforms": "Windows"
+  },
+  {
+    "name": "PeaZip",
+    "category": "File Archiver",
+    "officialDomain": "peazip.github.io",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Steam",
+    "category": "PC Gaming Client",
+    "officialDomain": "store.steampowered.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Discord",
+    "category": "Team & Voice Chat",
+    "officialDomain": "discord.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Spotify",
+    "category": "Music Streaming",
+    "officialDomain": "spotify.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Zoom Workplace",
+    "category": "Video Conferencing",
+    "officialDomain": "zoom.us",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Slack",
+    "category": "Team Messaging",
+    "officialDomain": "slack.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Notion",
+    "category": "Workspace & Notes",
+    "officialDomain": "notion.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Postman",
+    "category": "API Client",
+    "officialDomain": "postman.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "DBeaver Community",
+    "category": "Database Client",
+    "officialDomain": "dbeaver.io",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Oracle VirtualBox",
+    "category": "Virtualization",
+    "officialDomain": "virtualbox.org",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Tailscale",
+    "category": "Mesh VPN",
+    "officialDomain": "tailscale.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Bitwarden Desktop",
+    "category": "Password Manager",
+    "officialDomain": "bitwarden.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "calibre",
+    "category": "E-Book Manager",
+    "officialDomain": "calibre-ebook.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Inkscape",
+    "category": "Vector Graphics",
+    "officialDomain": "inkscape.org",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Krita",
+    "category": "Digital Painting",
+    "officialDomain": "krita.org",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Android Studio",
+    "category": "Mobile IDE",
+    "officialDomain": "developer.android.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "IntelliJ IDEA",
+    "category": "Java IDE",
+    "officialDomain": "jetbrains.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "iTerm2",
+    "category": "macOS Terminal",
+    "officialDomain": "iterm2.com",
+    "platforms": "macOS"
+  },
+  {
+    "name": "Raycast",
+    "category": "macOS Launcher",
+    "officialDomain": "raycast.com",
+    "platforms": "macOS"
+  },
+  {
+    "name": "Rectangle",
+    "category": "macOS Window Manager",
+    "officialDomain": "rectangleapp.com",
+    "platforms": "macOS"
+  },
+  {
+    "name": "IINA",
+    "category": "macOS Media Player",
+    "officialDomain": "iina.io",
+    "platforms": "macOS"
+  },
+  {
+    "name": "Keka",
+    "category": "macOS File Archiver",
+    "officialDomain": "keka.io",
+    "platforms": "macOS"
+  },
+  {
+    "name": "Ventoy",
+    "category": "Bootable USB",
+    "officialDomain": "ventoy.net",
+    "platforms": "Windows"
+  },
+  {
+    "name": "balenaEtcher",
+    "category": "OS Image Flasher",
+    "officialDomain": "etcher.balena.io",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "DaVinci Resolve",
+    "category": "Video Editor",
+    "officialDomain": "blackmagicdesign.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "RustDesk",
+    "category": "Remote Desktop",
+    "officialDomain": "rustdesk.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Signal Desktop",
+    "category": "Encrypted Messaging",
+    "officialDomain": "signal.org",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Go (Golang)",
+    "category": "Programming Language",
+    "officialDomain": "go.dev",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Rust (rustup)",
+    "category": "Systems Toolchain",
+    "officialDomain": "rust-lang.org",
+    "platforms": "Windows, macOS"
+  }
+]
