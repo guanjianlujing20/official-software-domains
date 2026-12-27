@@ -418,5 +418,185 @@
     "category": "Systems Toolchain",
     "officialDomain": "rust-lang.org",
     "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Cursor",
+    "category": "AI Code Editor",
+    "officialDomain": "cursor.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Ollama",
+    "category": "Local LLM Runner",
+    "officialDomain": "ollama.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "LM Studio",
+    "category": "Local LLM Desktop",
+    "officialDomain": "lmstudio.ai",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Claude Desktop",
+    "category": "AI Desktop Assistant",
+    "officialDomain": "claude.ai",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Figma",
+    "category": "UI Design Tool",
+    "officialDomain": "figma.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Zed",
+    "category": "Code Editor",
+    "officialDomain": "zed.dev",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Sublime Text",
+    "category": "Text & Code Editor",
+    "officialDomain": "sublimetext.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "GitHub Desktop",
+    "category": "Git GUI Client",
+    "officialDomain": "desktop.github.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Warp",
+    "category": "Modern Terminal",
+    "officialDomain": "warp.dev",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Ghostty",
+    "category": "macOS Terminal",
+    "officialDomain": "ghostty.org",
+    "platforms": "macOS"
+  },
+  {
+    "name": "UTM",
+    "category": "macOS Virtualization",
+    "officialDomain": "mac.getutm.app",
+    "platforms": "macOS"
+  },
+  {
+    "name": "Karabiner-Elements",
+    "category": "macOS Keyboard Customizer",
+    "officialDomain": "karabiner-elements.pqrs.org",
+    "platforms": "macOS"
+  },
+  {
+    "name": "AltTab",
+    "category": "macOS Window Switcher",
+    "officialDomain": "alt-tab-macos.netlify.app",
+    "platforms": "macOS"
+  },
+  {
+    "name": "WizTree",
+    "category": "Disk Space Analyzer",
+    "officialDomain": "diskanalyzer.com",
+    "platforms": "Windows"
+  },
+  {
+    "name": "TreeSize Free",
+    "category": "Disk Space Analyzer",
+    "officialDomain": "jam-software.com",
+    "platforms": "Windows"
+  },
+  {
+    "name": "Malwarebytes",
+    "category": "Anti-Malware Scanner",
+    "officialDomain": "malwarebytes.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Proton VPN",
+    "category": "Privacy VPN",
+    "officialDomain": "protonvpn.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Mullvad VPN",
+    "category": "Privacy VPN",
+    "officialDomain": "mullvad.net",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "WireGuard",
+    "category": "VPN Tunnel Client",
+    "officialDomain": "wireguard.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "1Password",
+    "category": "Password Manager",
+    "officialDomain": "1password.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "WhatsApp Desktop",
+    "category": "Messaging",
+    "officialDomain": "whatsapp.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "WeChat",
+    "category": "Messaging",
+    "officialDomain": "weixin.qq.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "CapCut",
+    "category": "Video Editor",
+    "officialDomain": "capcut.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Epic Games Launcher",
+    "category": "PC Gaming Client",
+    "officialDomain": "store.epicgames.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Parabolic",
+    "category": "Open-Source Media Downloader",
+    "officialDomain": "github.com/NickvisionApps/Parabolic",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Bruno",
+    "category": "Open-Source API Client",
+    "officialDomain": "usebruno.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Insomnia",
+    "category": "API Client",
+    "officialDomain": "insomnia.rest",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "TablePlus",
+    "category": "Database Client",
+    "officialDomain": "tableplus.com",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Neovim",
+    "category": "Terminal Code Editor",
+    "officialDomain": "neovim.io",
+    "platforms": "Windows, macOS"
+  },
+  {
+    "name": "Syncthing",
+    "category": "P2P File Sync",
+    "officialDomain": "syncthing.net",
+    "platforms": "Windows, macOS"
   }
 ]
